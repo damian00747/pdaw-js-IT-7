@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px 16px;
+    background-color: #3d2b1f;
+    color: #111;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.page {
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 396px;
+    padding: 28px;
+    border: 0;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+h1 {
+    margin: 0;
+    color: #3d2b1f;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin: 4px 0 16px;
+    color: #777;
+}
+
+.field {
+    margin-bottom: 10px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.field input {
+    width: 100%;
+    height: 39px;
+    padding: 8px 10px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.field input:focus {
+    border-color: #b08968;
+    outline: none;
+}
+
+.field input.invalid {
+    border-color: #e63946;
+}
+
+.error {
+    margin: 3px 0 0;
+    color: #e63946;
+    font-size: 13px;
+}
+
+.error:empty {
+    display: none;
+}
+
+.agreement {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 16px 0 18px;
+    cursor: pointer;
+}
+
+.agreement input {
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    min-height: 42px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #b08968;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.success {
+    text-align: center;
+    padding: 30px 28px 42px;
+}
+
+.success p {
+    margin: 16px 0 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 380px) {
+    .card {
+        padding: 24px 20px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+}
