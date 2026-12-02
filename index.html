@@ -8,3 +8,45 @@
     <script src="syte.js" defer></script>
 </head>
 <body>
+    <main class="page">
+        <form class="card" id="visit-form" novalidate>
+            <h1>🏛️ Muzeul Vatra Nordului</h1>
+            <p class="subtitle">Programează o vizită de grup</p>
+
+            <div class="field">
+                <label for="teacher">Numele profesorului</label>
+                <input id="teacher" name="teacher" type="text" autocomplete="name"
+                    aria-describedby="teacher-error">
+                <p class="error" id="teacher-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+                <label for="school">Școala</label>
+                <input id="school" name="school" type="text" autocomplete="organization"
+                    aria-describedby="school-error">
+                <p class="error" id="school-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+                <label for="students">Numărul de elevi</label>
+                <input id="students" name="students" type="text" inputmode="numeric"
+                    aria-describedby="students-error">
+                <p class="error" id="students-error" aria-live="polite"></p>
+            </div>
+
+            <label class="agreement" for="rules">
+                <input id="rules" name="rules" type="checkbox">
+                <span>Sunt de acord cu regulile</span>
+            </label>
+
+            <button id="submit-button" type="submit" disabled>Trimite cererea</button>
+        </form>
+
+        <section class="card success" id="success-message" aria-live="polite" hidden>
+            <h1>📜 Vizită programată!</h1>
+            <p id="confirmation"></p>
+        </section>
+    </main>
+
+</body>
+</html>
